@@ -1,0 +1,4 @@
+.env
+__pycache__/
+automated_responses/config/token_nicksaraev.json
+automated_responses/config/credentials.json
